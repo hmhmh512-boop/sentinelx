@@ -12,3 +12,4 @@ Detects:
 - Dangerous Permissions
 
 Runs fully OFFLINE.
+# sentinelx
